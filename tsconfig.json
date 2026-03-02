@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+//    "target": "ES6",
+    "lib": ["ES6", "DOM"],
+//    "module": "commonjs",
+//    "rootDir": "./src",
+//    "outDir": "./dist",
+//    "esModuleInterop": true,
+//    "strict": true
+  }
+}
